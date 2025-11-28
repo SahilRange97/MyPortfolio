@@ -204,7 +204,7 @@ export const projects = [
 
     {
         id: 2,
-        title: "Portfolio Web-App",
+        title: "Movie-Booking Web-App",
         description: "I built a modern movie booking app using React.js and TailwindCSS, featuring a clean UI, responsive layout, and smooth animations. The portfolio showcases my skills, projects, and experience, while focusing on performance, component reusability, and a visually appealing design.",
         image: quickShow,
         tags: ["HTML", "CSS", "JavaScript", "React JS", "Rest-API", "TailwindCss", "Vercel"],
