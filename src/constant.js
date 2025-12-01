@@ -173,15 +173,7 @@ export const education = [
         desc: "I completed my SSC from Samrath High School, Amravati, where I studied core subjects such as Mathematics, Science, Geography, History, and English.These subjects helped me build strong analytical thinking, problem- solving ability, and a solid academic base.My interest in logic and reasoning developed through Mathematics and Science", degree: "HSC(XII)",
         degree: "SSC(X)",
     },
-    // {
-    //     id: 3,
-    //     img: vpsLogo,
-    //     school: "Vatsalya Public School Govardhan, Mathura",
-    //     date: "Apr 2015 - March 2016",
-    //     grade: "87.5%",
-    //     desc: "I completed my class 10 education from Vatsalya Public School, Govardhan, under the CBSE board, where I studied Science with Computer.",
-    //     degree: "CBSE(X), Science with Computer Application",
-    // },
+
 ];
 
 export const projects = [

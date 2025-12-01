@@ -3,6 +3,7 @@ import { projects } from "../../constant";
 
 const Work = () => {
   const [selectedProject, setSelectedProject] = useState(null);
+  // console.log(selectedProject)
 
   const handleOpenModal = (project) => {
     setSelectedProject(project);
